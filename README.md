@@ -1,4 +1,4 @@
-# EventHub - Event Management & Registration Platform
+# EventHub - Event Management & Registration Platform Application live link : https://jitin483.up.railway.app/
 
 Organizations sign up, create events, build a public landing page (no code), design a dynamic
 registration form, set free ticket categories with capacity, publish a link, and manage participants.
@@ -24,12 +24,7 @@ cp .env.example .env        # optional; export the variables you need
 mvn spring-boot:run
 # open http://localhost:8080
 ```
-* MySQL: `SPRING_PROFILES_ACTIVE=mysql DB_URL=... DB_USER=... DB_PASSWORD=... mvn spring-boot:run`
-* Google login: create OAuth client in Google Cloud Console, redirect URI
-  `http://localhost:8080/login/oauth2/code/google`, then
-  `SPRING_PROFILES_ACTIVE=oauth2 GOOGLE_CLIENT_ID=... GOOGLE_CLIENT_SECRET=... mvn spring-boot:run`
-  (profiles can be combined: `mysql,oauth2`).
-* Email: set `MAIL_ENABLED=true` + `MAIL_HOST/MAIL_PORT/MAIL_USER/MAIL_PASSWORD`.
+
 
 ## Test credentials (seeded on first start)
 | Role | Email | Password |
@@ -64,7 +59,7 @@ erDiagram
 * `GlobalExceptionHandler` maps all errors to friendly pages/flash messages and logs them.
 
 ## Features
-Done: org sign-up/login/logout (+Google OAuth2), dashboard, event creation/edit, landing page builder
+Done: org sign-up/login/logout , dashboard, event creation/edit, landing page builder
 (2 templates, colors, fonts, banner/section images, 8 section types, add/remove/reorder, preview),
 dynamic form builder (9 field types, options, mandatory, min/max rules, presets), ticket categories + per-event limit +
 registration window + remaining seats + auto-stop, publish/unpublish/close/reopen/cancel/delete, unique readable URL,
